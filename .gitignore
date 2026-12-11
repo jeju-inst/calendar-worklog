@@ -1,0 +1,35 @@
+# 실제 사용자 설정 (개인정보: 캘린더 ID, slack/monday ID 등) — 절대 커밋 금지
+# 커밋되는 건 user-config.example.yaml 뿐.
+user-config.yaml
+**/user-config.yaml
+*.local.yaml
+
+# 캘린더/슬랙/monday 등에서 내려받은 실데이터·검증 산출물
+/scratch/
+/.tmp/
+
+# macOS
+.DS_Store
+
+# 에디터
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+
+# 새니타이즈 원본(실제 채널/UID/제외명단 포함) — 로컬 전용
+*.local.md
+briefing/logs/
+
+# 인증 토큰(만약 실수로 레포 안에 두더라도 방어)
+*claude-token*
+*.token
+slack-bot-token
+*.local.md.bak-*
+*.local.yaml.bak-*
+
+# 메일·결재 첨부 등 내려받은 원본(공문 등) — 커밋 금지
+/downloads/
